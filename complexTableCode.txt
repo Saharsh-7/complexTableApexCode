@@ -1,0 +1,36 @@
+public class TableApexCode {
+	
+    public static void main() {
+        	
+        
+        List<Map<String,List<Map<String,String>>>> personalInformation = new List<Map<String,List<Map<String,String>>>>();
+        
+        List<Map<String,String>> innerList = new List<Map<String,String>>();
+        
+        innerList.add(new map<String,String> {'S.No' => '1','FirstName' => 'A','LastName' => 'B',
+            'Age' => '5','LineAddress' => '20', 'City' =>'ZXY','State' =>'SYF', 
+            'ZipCode' => '2002', 'Country' => 'LTUX'});
+        
+        innerList.add(new map<String,String>{'S.No' => '2','FirstName' => 'c','LastName' => 'D', 
+            'Age' => '10', 'LineAddress' => '10', 'City' => 'LXU', 'State' => 'DAJ', 
+            'ZipCode' => '1958', 'Country' => 'SEMP'});
+        
+        innerList.add(new Map<String,String> {'S.No' => '3', 'FirstName' => 'E', 'LastName' => 'F', 'Age' => '15', 
+            'LineAddress' => '1', 'City' => 'WNO', 'State' => 'LMC', 'ZipCode' => '1698', 'Country' => 'MKFU'});
+        
+        // Checking only the map
+        for (Map<String,String> travel : innerList) {
+            
+            for (String key : travel.keySet()) {
+                 System.debug('Keys : ' + key + ' Values : ' + travel.get(key));
+            }
+                
+        }
+        
+      
+        
+        
+        
+    }
+    
+}
